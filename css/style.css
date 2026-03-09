@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+header {
+    background: #0d1b2a;
+    color: white;
+    padding: 15px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 70px;
+    margin-right: 15px;
+}
+
+nav {
+    background: #1b263b;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #415a77;
+}
+
+.perfil-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.perfil-img {
+    width: 180px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+    text-align: center;
+}
+
+input, button, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background: #1b263b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0d1b2a;
+    color: white;
+}
+.footer-contenido{
+    max-width:900px;
+    margin:auto;
+  }
+  
+  .redes{
+    margin-top:10px;
+  }
+  
+  .redes img{
+    width:40px;
+    margin:0 8px;
+    transition:.3s;
+  }
+  
+  .redes img:hover{
+    transform:scale(1.2);
+  }
+@media(max-width:600px){
+    .card{
+        padding:18px
+    }
+}
